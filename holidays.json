@@ -1,0 +1,5614 @@
+{
+  "year": 2026,
+  "countries": {
+    "AD": {
+      "name": "Andorra",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Saint John The Baptist Day",
+          "reason": "banks",
+          "type": "public"
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "International Workers' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Arafat Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "AL": {
+      "name": "Albania",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "International Labor Day(Dita Ndërkombëtare e Punës)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Greater Bajram / Feast of Sacrifice(Kurban Bajramit)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-04",
+          "weekday": "Monday",
+          "name": "Public Holiday(8th Summit of the EPC)(workday moved to Sat. Apr. 18)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-09",
+          "weekday": "Saturday",
+          "name": "Victory and Peace Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "1st Republic Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-05",
+          "weekday": "Sunday",
+          "name": "Constitution Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "AO": {
+      "name": "Angola",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "AR": {
+      "name": "Argentina",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "First Government Day(Día de la Revolución de Mayo)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-15",
+          "weekday": "Monday",
+          "name": "Paso a la Inmortalidad del Gral. de Güemes(in lieu of June 17)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-20",
+          "weekday": "Saturday",
+          "name": "Paso a la Inmortalidad del Gral. Belgrano",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-09",
+          "weekday": "Thursday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-10",
+          "weekday": "Friday",
+          "name": "Public Holiday(día no laborable con fines turísticos)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "AT": {
+      "name": "Austria",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day(Staatsfeiertag)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-04",
+          "weekday": "Monday",
+          "name": "Saint Florian(OÖ)",
+          "reason": "regional government schools",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "AU": {
+      "name": "Australia",
+      "holidays": [
+        {
+          "date": "2026-05-04",
+          "weekday": "Monday",
+          "name": "May Day/Labour Day(NTQLD)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Western Australia Day(WA)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Reconciliation Day(ACT)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-08",
+          "weekday": "Monday",
+          "name": "King's Birthday(ACTNSWNTSATASVIC)",
+          "reason": "regional",
+          "type": "public"
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "holidays": [
+        {
+          "date": "2026-05-09",
+          "weekday": "Saturday",
+          "name": "Day of Victory over Fascism",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-11",
+          "weekday": "Monday",
+          "name": "Victory over Fascism holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Gurban Bayram(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Independence Day/Gurban Bayram Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-15",
+          "weekday": "Monday",
+          "name": "National Day of Salvation",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-26",
+          "weekday": "Friday",
+          "name": "Armed Forces Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BB": {
+      "name": "Barbados",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Buddha Purnuma(Buddha Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Eid-ul-Azha Holiday",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid-ul-Azha Holiday",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid-ul-Azha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid-ul-Azha Holiday",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Eid-ul-Azha Holiday",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Eid-ul-Azha Holiday",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-26",
+          "weekday": "Friday",
+          "name": "Ashura(Muharrum)",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-01",
+          "weekday": "Wednesday",
+          "name": "July Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        }
+      ]
+    },
+    "BE": {
+      "name": "Belgium",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-08",
+          "weekday": "Friday",
+          "name": "Fête de l'iris(Brussels Region Day)",
+          "reason": "municipal government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-15",
+          "weekday": "Friday",
+          "name": "Ascension Friday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-11",
+          "weekday": "Saturday",
+          "name": "Flemish Community Day",
+          "reason": "regional government linguistic",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-21",
+          "weekday": "Tuesday",
+          "name": "National Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-06",
+          "weekday": "Wednesday",
+          "name": "Saint George's Day / Army Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Culture and Literacy Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Culture and Literacy Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-03",
+          "weekday": "Sunday",
+          "name": "Labour Day Holiday",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Arafat Day",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Islamic New Year",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Ashura Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-26",
+          "weekday": "Friday",
+          "name": "Ashura",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-28",
+          "weekday": "Sunday",
+          "name": "Ashura Holiday",
+          "reason": "banks government",
+          "type": "public"
+        }
+      ]
+    },
+    "BI": {
+      "name": "Burundi",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Aid-El-Hadj(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-08",
+          "weekday": "Monday",
+          "name": "President Pierre Nkurunziza Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-01",
+          "weekday": "Wednesday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BJ": {
+      "name": "Benin",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Tabaski(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BN": {
+      "name": "Brunei",
+      "holidays": [
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Feast of Sacrifice(Hari Raya Aidil Adha)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Royal Brunei Armed Forces Day(Hari Ulang Tahun Angkatan Bersenjata Diraja Brunei)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Royal Brunei Armed Forces Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-17",
+          "weekday": "Wednesday",
+          "name": "Islamic New Year(Ilal Hijrah 1448)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-30",
+          "weekday": "Tuesday",
+          "name": "Mid-Year Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-15",
+          "weekday": "Wednesday",
+          "name": "H.M. the Sultan's Birthday(Hari Keputeraan Kebawah Duli Yang Maha Mulia Paduka Seri Baginda Sultan)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BO": {
+      "name": "Bolivia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Chuquisaca Day(Feriado Departamental) (H)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Día de la Madre Boliviana(only for mothers)",
+          "reason": "other afternoon",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-05",
+          "weekday": "Friday",
+          "name": "Corpus Christi Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-22",
+          "weekday": "Monday",
+          "name": "Año Nuevo Andino Amazónico Chaqueño Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-16",
+          "weekday": "Thursday",
+          "name": "La Paz Day(Feriado Departamental) (L)",
+          "reason": "regional",
+          "type": "public"
+        }
+      ]
+    },
+    "BR": {
+      "name": "Brazil",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day(Dia Mundial do Trabalho)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi Day",
+          "reason": "banks ponto facultativo",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-05",
+          "weekday": "Friday",
+          "name": "Ponto Facultativo",
+          "reason": "ponto facultativo",
+          "type": "public"
+        }
+      ]
+    },
+    "BS": {
+      "name": "Bahamas",
+      "holidays": [
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-05",
+          "weekday": "Friday",
+          "name": "Sir Randol Fawkes Day(Labour Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-10",
+          "weekday": "Friday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BT": {
+      "name": "Bhutan",
+      "holidays": [
+        {
+          "date": "2026-05-02",
+          "weekday": "Saturday",
+          "name": "Anniversary of the 3rd Druk Gyalpo",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Lord Buddha's Parinirvana",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Birth Anniversary of Guru Rinpoche",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-18",
+          "weekday": "Saturday",
+          "name": "The First Sermon of Lord Buddha",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BW": {
+      "name": "Botswana",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-01",
+          "weekday": "Wednesday",
+          "name": "Sir Seretse Khama Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-20",
+          "weekday": "Monday",
+          "name": "President's Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-21",
+          "weekday": "Tuesday",
+          "name": "President's Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BY": {
+      "name": "Belarus",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-09",
+          "weekday": "Saturday",
+          "name": "Victory Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-03",
+          "weekday": "Friday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "BZ": {
+      "name": "Belize",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "CA": {
+      "name": "Canada",
+      "holidays": [
+        {
+          "date": "2026-05-18",
+          "weekday": "Monday",
+          "name": "Victoria Day(not statutory in NB NL NS PE)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-18",
+          "weekday": "Monday",
+          "name": "Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-18",
+          "weekday": "Monday",
+          "name": "Victoria Day(NB)(prescribed day of rest)",
+          "reason": "regional other",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-21",
+          "weekday": "Sunday",
+          "name": "National Indigenous Peoples Day(NTYT)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-22",
+          "weekday": "Monday",
+          "name": "June Holiday(NL)",
+          "reason": "regional government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Saint Jean Baptiste(QC)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-01",
+          "weekday": "Wednesday",
+          "name": "Canada Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-09",
+          "weekday": "Thursday",
+          "name": "Nunavut Day(NU)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-13",
+          "weekday": "Monday",
+          "name": "Orangeman’s Day Holiday(NL)",
+          "reason": "regional government",
+          "type": "public"
+        }
+      ]
+    },
+    "CH": {
+      "name": "Switzerland",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day(BLBSJUNESHSO*TGTIZH)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day(Auffahrt)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday(AG*AIARBEBLBSFR*GEGLGRJULUNW*OW*SGSHSO*SZTGTIURVDVS*ZG*ZH)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi(Fronleichnam) (AG*AIFR*JULUNWOWSOSZTIURVSZG)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-23",
+          "weekday": "Tuesday",
+          "name": "Jurassic Plebiscite Commemoration(JU)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-29",
+          "weekday": "Monday",
+          "name": "St. Peter and St. Paul(TI)",
+          "reason": "regional",
+          "type": "public"
+        }
+      ]
+    },
+    "CL": {
+      "name": "Chile",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-21",
+          "weekday": "Thursday",
+          "name": "Navy Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-21",
+          "weekday": "Sunday",
+          "name": "Día Nacional de los Pueblos Indígenas",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-29",
+          "weekday": "Monday",
+          "name": "Saints Peter and Paul's Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-16",
+          "weekday": "Thursday",
+          "name": "Lady of Carmen Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "CM": {
+      "name": "Cameroon",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-20",
+          "weekday": "Wednesday",
+          "name": "National Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Djouldé Laihadji / Tabaski(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "CN": {
+      "name": "China",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-02",
+          "weekday": "Saturday",
+          "name": "Labour Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-03",
+          "weekday": "Sunday",
+          "name": "Labour Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-04",
+          "weekday": "Monday",
+          "name": "Labour Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-05",
+          "weekday": "Tuesday",
+          "name": "Labour Day Holiday(workday moved to Sat. May 9)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-19",
+          "weekday": "Friday",
+          "name": "Dragon Boat Festival(Duan Wu Jie)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-20",
+          "weekday": "Saturday",
+          "name": "Dragon Boat Festival Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-21",
+          "weekday": "Sunday",
+          "name": "Dragon Boat Festival Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "CO": {
+      "name": "Colombia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-18",
+          "weekday": "Monday",
+          "name": "Ascension Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-08",
+          "weekday": "Monday",
+          "name": "Corpus Christi Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-15",
+          "weekday": "Monday",
+          "name": "Sagrado Corazon(Sacred Heart Holiday)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-29",
+          "weekday": "Monday",
+          "name": "Saints Peter and Paul's Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-20",
+          "weekday": "Monday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "CU": {
+      "name": "Cuba",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day(Día Internacional de los Trabajadores)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-25",
+          "weekday": "Saturday",
+          "name": "Revolution Anniversary(Conmemoración al asalto al Cuartel Moncada)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-26",
+          "weekday": "Sunday",
+          "name": "Revolution Anniversary(Día de la Rebeldía Nacional)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-27",
+          "weekday": "Monday",
+          "name": "Revolution Anniversary(Conmemoración del asalto a Moncada)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-28",
+          "weekday": "Tuesday",
+          "name": "Revolution Anniversary Holiday(tentative)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "CY": {
+      "name": "Cyprus",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Orthodox Whit Monday(Kataklysmos)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "DE": {
+      "name": "Germany",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday(BB)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi(BWBYHENWRPSLSN*TH*)",
+          "reason": "regional",
+          "type": "public"
+        }
+      ]
+    },
+    "DJ": {
+      "name": "Djibouti",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Youm Arafat",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Aïd el Addha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Aïd el Addha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Awal Mouharam(Islamic New Year)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-27",
+          "weekday": "Saturday",
+          "name": "National Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-28",
+          "weekday": "Sunday",
+          "name": "National Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "DK": {
+      "name": "Denmark",
+      "holidays": [
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-15",
+          "weekday": "Friday",
+          "name": "Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday(Pentecost)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-05",
+          "weekday": "Friday",
+          "name": "Constitution Day(Grundlovsdag)",
+          "reason": "banks other",
+          "type": "public"
+        }
+      ]
+    },
+    "DZ": {
+      "name": "Algeria",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Awal Mouharem(Islamic New Year)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Achoura(Ashura)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-05",
+          "weekday": "Sunday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "EC": {
+      "name": "Ecuador",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Battle of Pichincha Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Battle of Pichincha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-24",
+          "weekday": "Friday",
+          "name": "Guayaquil Day Holiday",
+          "reason": "municipal",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-25",
+          "weekday": "Saturday",
+          "name": "Guayaquil Day",
+          "reason": "municipal",
+          "type": "public"
+        }
+      ]
+    },
+    "EE": {
+      "name": "Estonia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Kevadpüha(Spring Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday(Pentecost)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-22",
+          "weekday": "Monday",
+          "name": "Shortened Workday",
+          "reason": "other afternoon",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-23",
+          "weekday": "Tuesday",
+          "name": "Victory Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Midsummer's Day / Saint John's Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "EG": {
+      "name": "Egypt",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Wakfet Arafat",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-18",
+          "weekday": "Thursday",
+          "name": "El Hijra(Islamic New Year)(might move back to June 17)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-01",
+          "weekday": "Wednesday",
+          "name": "Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-02",
+          "weekday": "Thursday",
+          "name": "June 30th Anniversary Holiday(might move back to June 30)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-23",
+          "weekday": "Thursday",
+          "name": "Revolution Day(National Day)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "ES": {
+      "name": "Spain",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day(Fiesta del Trabajo)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-02",
+          "weekday": "Saturday",
+          "name": "Community Day(Fiesta de la Comunidad de Madrid) (MD)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-15",
+          "weekday": "Friday",
+          "name": "San Isidro(Madrid City) (MD)",
+          "reason": "municipal",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Fiesta del Sacrificio(Eid Al Adha) (CE)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Fiesta del Sacrificio(Eid Al Adha) (ML)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Community Day(Día de Canarias) (CN)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi(CM)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-09",
+          "weekday": "Tuesday",
+          "name": "Community Day(Día de La Rioja) (RI)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-09",
+          "weekday": "Tuesday",
+          "name": "Community Day(Día de la Región de Murcia) (MC)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-13",
+          "weekday": "Saturday",
+          "name": "San Antonio(CE)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "San Juan(CTGAVC)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-25",
+          "weekday": "Saturday",
+          "name": "Santiago Apóstol(PV)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-25",
+          "weekday": "Saturday",
+          "name": "Community Day(Día Nacional de Galicia) (GA)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-28",
+          "weekday": "Tuesday",
+          "name": "Día de las Instituciones(CB)",
+          "reason": "regional",
+          "type": "public"
+        }
+      ]
+    },
+    "ET": {
+      "name": "Ethiopia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "International Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-05",
+          "weekday": "Tuesday",
+          "name": "Arbegnoch Qen(Patriots' Victory Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Id Al Adaha / Arefa(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "FI": {
+      "name": "Finland",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Vappu(May Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday(Pentecost)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-19",
+          "weekday": "Friday",
+          "name": "Midsummer's Eve",
+          "reason": "banks other",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-20",
+          "weekday": "Saturday",
+          "name": "Midsummer's Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "FJ": {
+      "name": "Fiji",
+      "holidays": [
+        {
+          "date": "2026-05-15",
+          "weekday": "Friday",
+          "name": "Girmit Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Ratu Sir Lala Sukuna Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "FR": {
+      "name": "France",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-08",
+          "weekday": "Friday",
+          "name": "Victory Day(Armistice 1945)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-14",
+          "weekday": "Tuesday",
+          "name": "Quatorze Juillet(National Day)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "GA": {
+      "name": "Gabon",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Aïd-el-Kébir(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "holidays": [
+        {
+          "date": "2026-05-09",
+          "weekday": "Saturday",
+          "name": "Victory Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-12",
+          "weekday": "Tuesday",
+          "name": "Saint Andrew the First Called Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-17",
+          "weekday": "Sunday",
+          "name": "Family Purity Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "GH": {
+      "name": "Ghana",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day/Workers' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-01",
+          "weekday": "Wednesday",
+          "name": "Republic Day/National Day of Prayer and Thanksgiving(might move to Fri. Jul. 3)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "GM": {
+      "name": "Gambia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "African Liberation Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Tobaski / Eid Al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Tobaski / Eid Al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Tamharrat",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Yawmul Ashura(Tamxarit)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-22",
+          "weekday": "Wednesday",
+          "name": "Revolution Day(July 22nd Anniversary)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "GN": {
+      "name": "Guinea",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Africa Day(OAU Anniversary)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Tabaski(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Tabaski Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "GR": {
+      "name": "Greece",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Orthodox Whit Sunday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Orthodox Whit Monday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "GT": {
+      "name": "Guatemala",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-10",
+          "weekday": "Sunday",
+          "name": "Mothers'Day(only for women employees)",
+          "reason": "other",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-26",
+          "weekday": "Friday",
+          "name": "Bank Holiday(Día del Empleado Bancario)",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-29",
+          "weekday": "Monday",
+          "name": "Army Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "HN": {
+      "name": "Honduras",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "HR": {
+      "name": "Croatia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day(Praznik rada)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "National Day(Dan državnosti)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi Day(Tijelovo)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-22",
+          "weekday": "Monday",
+          "name": "Anti-Fascist Resistance Day(Dan antifašističke borbe)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "HT": {
+      "name": "Haiti",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor and Agriculture Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-18",
+          "weekday": "Monday",
+          "name": "Flag and University Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "HU": {
+      "name": "Hungary",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "International Labor Day(Hari Buruh Internasional)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day(Kenaikan Yesus Kristus)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-15",
+          "weekday": "Friday",
+          "name": "Public Holiday(Cuti Bersama 2026)(widespread nationwide)",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Feast of Sacrifice(Hari Raya Idul Adha 1447 Hijriyah)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Public Holiday(Cuti Bersama 2026)(widespread nationwide)",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Buddha Day(Hari Raya Waisak)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Pancasila Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Islamic New Year(Tahun Baru Islam 1448 Hijriyah)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "IE": {
+      "name": "Ireland",
+      "holidays": [
+        {
+          "date": "2026-05-04",
+          "weekday": "Monday",
+          "name": "May Bank Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "June Bank Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "holidays": [
+        {
+          "date": "2026-05-22",
+          "weekday": "Friday",
+          "name": "Shavuot(Pentecost)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-23",
+          "weekday": "Thursday",
+          "name": "Tisha b'Av Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        }
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Buddha Purnima / Shyadar Pidar(ANARAS*BRCGCH*DLHPHR*JHJKLALDMHMPMZOR*SK*TRUKUPWB)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day / Labor Day(AN*AP*ASBRDH*GAJH*KAKLMNPBPYTNTR*WB)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Maharashtra Din(MH)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-09",
+          "weekday": "Saturday",
+          "name": "Rabindra Nath Tagore Jayanti(TR*WB)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-16",
+          "weekday": "Saturday",
+          "name": "Sabitri Amabasya(OR*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-16",
+          "weekday": "Saturday",
+          "name": "State Day(SK)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-23",
+          "weekday": "Saturday",
+          "name": "Urs Shah-I-Hamdan Sahib(JK*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Birthday of Kazi Nazrul Islam(TR*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Day before Bakri Id / Id-ul-Zuha(WB*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Bakri Id / Id-ul-Zuha(Feast of Sacrifice) (ANAPASCGCHDLGJHPHRJHJKKLLALDMLMNMPMZNLOR*PBTRTSUKUPWB)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Day before Bakri Id / Id-ul-Zuha(PY*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Bakri Id / Id-ul-Zuha(Feast of Sacrifice) (BRGA*KAMHPY*RJTN)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid-Ul-Azha Holiday(JK)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Saga Dawa(SK*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Janmotsav of Sri Sri Madhabdeva(AS*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Eid-e-Ghadeer(LA*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-14",
+          "weekday": "Sunday",
+          "name": "Pahaliraja / Pahili Raja(OR*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-15",
+          "weekday": "Monday",
+          "name": "Raja Sankranti(OR)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-15",
+          "weekday": "Monday",
+          "name": "YMA Day(MZ)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-17",
+          "weekday": "Wednesday",
+          "name": "Maharana Pratap Jayanti(HP*HRMP*RJ)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-18",
+          "weekday": "Thursday",
+          "name": "Martyrdom Day of Sri Guru Arjun Dev Ji(PB)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-22",
+          "weekday": "Monday",
+          "name": "Mela Khir Bhawani(JK*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Hemis Tsechu(LA*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Muharram / Ashoora(APKL*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-26",
+          "weekday": "Friday",
+          "name": "Muharram / Ashoora(ANBRCGDLGJ*HP*JHJKKALALDMHMPMZOR*RJTNTR*TSUK*UPWB)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-29",
+          "weekday": "Monday",
+          "name": "Kabir Jayanti(BR*CG*HPHR*PB)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-30",
+          "weekday": "Tuesday",
+          "name": "Hul Divas(JH*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-30",
+          "weekday": "Tuesday",
+          "name": "Remna Ni(MZ)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-05",
+          "weekday": "Sunday",
+          "name": "Guru Hargobind Ji's Jayanti(JK)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-06",
+          "weekday": "Monday",
+          "name": "MHIP Day(MZ)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-09",
+          "weekday": "Thursday",
+          "name": "Beh Deinkhlan(ML)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-13",
+          "weekday": "Monday",
+          "name": "Bhanu Jayanti(SK*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-13",
+          "weekday": "Monday",
+          "name": "Birthday of Poet Bhanu Bhakt(Darjeeling and Kalimpong District only) (WB*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-16",
+          "weekday": "Thursday",
+          "name": "Ratha Yathra / Kang(JH*MNORWB*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-16",
+          "weekday": "Thursday",
+          "name": "Harela(UK)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-17",
+          "weekday": "Friday",
+          "name": "Death Anniversary of U Tirot Sing(ML)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-18",
+          "weekday": "Saturday",
+          "name": "Drukpa Tshechi(SK)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-22",
+          "weekday": "Wednesday",
+          "name": "Kharchi Puja(TR)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-24",
+          "weekday": "Friday",
+          "name": "Guru Rimpoche's Thungkar Tshechu(SK*)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-31",
+          "weekday": "Friday",
+          "name": "Martyrdom Day of Shahid Udham Singh(HR*PB)",
+          "reason": "regional",
+          "type": "public"
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Eid al-Ghadir",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Islamic New Year",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Ashura",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "holidays": [
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid-e-Qorban(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Demise of Imam Khomeini",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Eid-e-Ghadir",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-05",
+          "weekday": "Friday",
+          "name": "15th Khordad National Uprising(1963)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Tasoua Hosseini",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Ashura Hosseini(Martyrdom of Imam Hussein)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "IS": {
+      "name": "Iceland",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday(Pentecost)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-17",
+          "weekday": "Wednesday",
+          "name": "Independence Day(National Day)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "IT": {
+      "name": "Italy",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-02",
+          "weekday": "Tuesday",
+          "name": "National Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-29",
+          "weekday": "Monday",
+          "name": "Saints Peter and Paul(Rome)",
+          "reason": "municipal",
+          "type": "public"
+        }
+      ]
+    },
+    "JM": {
+      "name": "Jamaica",
+      "holidays": [
+        {
+          "date": "2026-05-23",
+          "weekday": "Saturday",
+          "name": "National Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "National Labour Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordan",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Independence Day(might be moved to  Sun. May. 24)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Islamic New Year",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japan",
+      "holidays": [
+        {
+          "date": "2026-05-03",
+          "weekday": "Sunday",
+          "name": "Constitution Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-04",
+          "weekday": "Monday",
+          "name": "Greenery Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-05",
+          "weekday": "Tuesday",
+          "name": "Children's Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-06",
+          "weekday": "Wednesday",
+          "name": "Designated Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-20",
+          "weekday": "Monday",
+          "name": "Marine Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "KE": {
+      "name": "Kenya",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Idd-ul-Azha",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Madaraka Day(National Day)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "KH": {
+      "name": "Cambodia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "International Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Visakh Bochea Day(Buddha Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-05",
+          "weekday": "Tuesday",
+          "name": "Royal Ploughing Ceremony(Pithi Chrat Preah Neanng Korl)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "King Norodom Sihamoni's Birthday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-18",
+          "weekday": "Thursday",
+          "name": "Ex-Queen Norodom Monineath's Birthday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "KM": {
+      "name": "Comoros",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Ide el Kabir(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Ide el Kabir Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Muharram(Islamic New Year)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-06",
+          "weekday": "Monday",
+          "name": "Fête d'Indépendance(National Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-07",
+          "weekday": "Tuesday",
+          "name": "Lendemain de la Fête d'Indépendance",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "holidays": [
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Arafat Day",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid al Adha Holiday",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Eid al Adha Holiday",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Hejira New Year(Islamic New Year)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Unity Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-07",
+          "weekday": "Thursday",
+          "name": "Homeland Defender Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-09",
+          "weekday": "Saturday",
+          "name": "Victory Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-11",
+          "weekday": "Monday",
+          "name": "Victory Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Kurban Ait(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-06",
+          "weekday": "Monday",
+          "name": "Day of the Capital",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "LA": {
+      "name": "Laos",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "International Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-20",
+          "weekday": "Monday",
+          "name": "Lao Women Union's Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-03",
+          "weekday": "Sunday",
+          "name": "Martyrs' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-10",
+          "weekday": "Sunday",
+          "name": "Resistance and Liberation Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "South Liberation Day",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid al Adha Holiday",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Hegira(Islamic New Year 1448 AH)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Ashoura",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "LT": {
+      "name": "Lithuania",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-03",
+          "weekday": "Sunday",
+          "name": "Mothers' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-07",
+          "weekday": "Sunday",
+          "name": "Fathers' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Jonines(Saint John's Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-06",
+          "weekday": "Monday",
+          "name": "Day of the State(Coronation of King Mindaugas)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-09",
+          "weekday": "Saturday",
+          "name": "Europe Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-23",
+          "weekday": "Tuesday",
+          "name": "Grand Duke's Birthday(National Day)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "LV": {
+      "name": "Latvia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day(Darba svetki)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-04",
+          "weekday": "Monday",
+          "name": "Declaration of Independence Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-22",
+          "weekday": "Monday",
+          "name": "Midsummer Holiday(workday moved to Sat. June 27)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-23",
+          "weekday": "Tuesday",
+          "name": "Ligo(Midsummer's Eve)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Jani(Saint John's Day)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "LY": {
+      "name": "Libya",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Arafat Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid ul Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid ul Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid ul Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Islamic New Year",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "MA": {
+      "name": "Morocco",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Aïd al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Aïd al Adha Holiday",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-17",
+          "weekday": "Wednesday",
+          "name": "1er Moharrem(Islamic New Year)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-30",
+          "weekday": "Thursday",
+          "name": "Throne Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "MC": {
+      "name": "Monaco",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-15",
+          "weekday": "Friday",
+          "name": "Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi(Fête Dieu)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "MD": {
+      "name": "Moldova",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "International Solidarity Day of Workers",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-09",
+          "weekday": "Saturday",
+          "name": "Victory Day / Day of Europe",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "International Children's Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "ME": {
+      "name": "Montenegro",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-02",
+          "weekday": "Saturday",
+          "name": "May Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-21",
+          "weekday": "Thursday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-22",
+          "weekday": "Friday",
+          "name": "Independence Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-13",
+          "weekday": "Monday",
+          "name": "Statehood Day(National Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-14",
+          "weekday": "Tuesday",
+          "name": "Statehood Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "MG": {
+      "name": "Madagascar",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday(Pentecost)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Id al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-26",
+          "weekday": "Friday",
+          "name": "Independence Day(Fetin'ny Fahaleovantena)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "ML": {
+      "name": "Mali",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Africa Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Tabaski(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-26",
+          "weekday": "Friday",
+          "name": "Achoura(tentative)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mongolia",
+      "holidays": [
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Buddha Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Mothers' and Children's Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-11",
+          "weekday": "Saturday",
+          "name": "Naadam(National Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-12",
+          "weekday": "Sunday",
+          "name": "Naadam Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-13",
+          "weekday": "Monday",
+          "name": "Naadam Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-14",
+          "weekday": "Tuesday",
+          "name": "Naadam Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-15",
+          "weekday": "Wednesday",
+          "name": "Naadam Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "MT": {
+      "name": "Malta",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Workers' Day(Jum il-Haddiem)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-07",
+          "weekday": "Sunday",
+          "name": "Sette Giugno",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-29",
+          "weekday": "Monday",
+          "name": "Feast of St. Peter and St. Paul(L-Imnarja)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "MU": {
+      "name": "Mauritius",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldives",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Hajj Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid ul-Ad'haa(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "On the Occasion of Eid ul-Ad'haa",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "On the Occasion of Eid ul-Ad'haa",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "On the Occasion of Eid ul-Ad'haa",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Islamic New Year 1448(Hijri)",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-26",
+          "weekday": "Sunday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-27",
+          "weekday": "Monday",
+          "name": "On the Occasion of Independence Day",
+          "reason": "banks government",
+          "type": "public"
+        }
+      ]
+    },
+    "MX": {
+      "name": "Mexico",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-11",
+          "weekday": "Thursday",
+          "name": "Public Holiday(FIFA World Cup Opening Ceremony) (Mexico City)",
+          "reason": "municipal",
+          "type": "public"
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-03",
+          "weekday": "Sunday",
+          "name": "Labour Day Holiday(KDH)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-17",
+          "weekday": "Sunday",
+          "name": "State Public Holiday(Raja's Birthday) (PLS)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-18",
+          "weekday": "Monday",
+          "name": "State Public Holiday(PLS)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-22",
+          "weekday": "Friday",
+          "name": "State Public Holiday(Hari Hol Pahang) (PHG)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Hari Arafah(Arafat Day) (KTNTRG)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Hari Raya Qurban(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Hari Raya Qurban, Day 2(KDHKTNPLSTRG)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "State Public Holiday(Harvest Festival) (LBNSBH)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Wesak(Buddha Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "State Public Holiday(LBNSBH)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "State Public Holiday(Hari Gawai Dayak) (SRW)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Birthday of SPB Yang di-Pertuan Agong",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-02",
+          "weekday": "Tuesday",
+          "name": "Wesak Holiday(except KDH KTN SRW TRG)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-02",
+          "weekday": "Tuesday",
+          "name": "State Public Holiday(SRW)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-03",
+          "weekday": "Wednesday",
+          "name": "Wesak Holiday(SRW)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-03",
+          "weekday": "Wednesday",
+          "name": "State Public Holiday(LBNSBH)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "State Public Holiday(SRW)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-17",
+          "weekday": "Wednesday",
+          "name": "Awal Muharram(Islamic New Year)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-21",
+          "weekday": "Sunday",
+          "name": "State Public Holiday(Sultan's Birthday) (KDH)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-07",
+          "weekday": "Tuesday",
+          "name": "State Public Holiday(George Town UNESCO Heritage Day) (PNG)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-11",
+          "weekday": "Saturday",
+          "name": "State Public Holiday(Ruler's Birthday) (PNG)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-21",
+          "weekday": "Tuesday",
+          "name": "State Public Holiday(Hari Hol Almarhum Sultan Iskandar) (JHR)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-22",
+          "weekday": "Wednesday",
+          "name": "State Public Holiday(Sarawak Day) (SRW)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-31",
+          "weekday": "Friday",
+          "name": "State Public Holiday(Sultan's Birthday) (PHG)",
+          "reason": "regional",
+          "type": "public"
+        }
+      ]
+    },
+    "MZ": {
+      "name": "Mozambique",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Workers' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "NA": {
+      "name": "Namibia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Workers' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-04",
+          "weekday": "Monday",
+          "name": "Cassinga Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Africa Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Genocide Remembrance Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "NE": {
+      "name": "Niger",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Tabaski(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Tabaski(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Muharam(Islamic New Year)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-26",
+          "weekday": "Sunday",
+          "name": "Anniversary of the CNSP Coup",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "NG": {
+      "name": "Nigeria",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid-ul-Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid-ul-Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-12",
+          "weekday": "Friday",
+          "name": "Democracy Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "NI": {
+      "name": "Nicaragua",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Mothers' Day(Día de las Madres)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-19",
+          "weekday": "Sunday",
+          "name": "Sandinista Revolution Anniversary",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-20",
+          "weekday": "Monday",
+          "name": "Sandinista Revolution Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "NL": {
+      "name": "Netherlands",
+      "holidays": [
+        {
+          "date": "2026-05-05",
+          "weekday": "Tuesday",
+          "name": "Liberation Day",
+          "reason": "other government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday(Pentecost)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "NO": {
+      "name": "Norway",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-17",
+          "weekday": "Sunday",
+          "name": "Constitution Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday(Pentecost)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Buddha Jayanti(Bhudda Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "International Workers Day(Majdoor Divas)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Ubhauli festival/Chandi Purnima(May Full Moon) (for Kirat, Rai, Yakhkha, Sunuwar, and Limbu employees)",
+          "reason": "other",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Edul Aajaha / Bakar Eed(Feast of Sacrifice)",
+          "reason": "muslim",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Ganatantra Diwas / Republic Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "holidays": [
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-18",
+          "weekday": "Thursday",
+          "name": "Islamic New Year",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "PA": {
+      "name": "Panama",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day(Día del Trabajador)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "PE": {
+      "name": "Peru",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-07",
+          "weekday": "Sunday",
+          "name": "Battle of Arica / Flag Day(might move to Mon. Jun. 8)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Fiesta del Inti Raymi",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-29",
+          "weekday": "Monday",
+          "name": "Saints Peter and Paul's Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-23",
+          "weekday": "Thursday",
+          "name": "Día de la Fuerza Aérea del Perú(might move to Mon. Jul. 27)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-28",
+          "weekday": "Tuesday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-29",
+          "weekday": "Wednesday",
+          "name": "Independence Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "PH": {
+      "name": "Philippines",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day(Araw ng Manggagawa)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Day of Arafah(BARMM)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid'l Adha",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "1st Day of Tashriq(BARMM)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-12",
+          "weekday": "Friday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Manila Day(Araw ng Maynila)",
+          "reason": "regional",
+          "type": "public"
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eidul Azha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eidul Azha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Youm-e-Takbeer",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eidul Azha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Ashura Holiday(Yaum-e-Ashur)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Ashura Holiday(Yaum-e-Ashur)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-01",
+          "weekday": "Wednesday",
+          "name": "July Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        }
+      ]
+    },
+    "PL": {
+      "name": "Poland",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "State Holiday(Swieto Panstwowe)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-03",
+          "weekday": "Sunday",
+          "name": "Constitution Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday(Pentecost)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "PT": {
+      "name": "Portugal",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Corpus Christi(Corpo de Deus)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-10",
+          "weekday": "Wednesday",
+          "name": "National Day(Dia de Portugal e de Camões)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-13",
+          "weekday": "Saturday",
+          "name": "Saint Anthony's Day(Lisbon)",
+          "reason": "municipal",
+          "type": "public"
+        }
+      ]
+    },
+    "PY": {
+      "name": "Paraguay",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Día de la Independencia Nacional",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-15",
+          "weekday": "Friday",
+          "name": "Día de la Madre",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-12",
+          "weekday": "Friday",
+          "name": "Chaco Armistice Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-20",
+          "weekday": "Saturday",
+          "name": "Día de la Jurada de la Constitución Nacional",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "holidays": [
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid al Adha Holiday",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Eid al Adha Holiday",
+          "reason": "government",
+          "type": "public"
+        }
+      ]
+    },
+    "RO": {
+      "name": "Romania",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day(Ziua muncii)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Pentecost(Rusalii)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Pentecost Monday(Doua zi de Rusalii)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "International Children's Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "RS": {
+      "name": "Serbia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day(Praznik rada)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-02",
+          "weekday": "Saturday",
+          "name": "May Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "RU": {
+      "name": "Russia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-02",
+          "weekday": "Saturday",
+          "name": "Labor Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-03",
+          "weekday": "Sunday",
+          "name": "Labor Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-09",
+          "weekday": "Saturday",
+          "name": "Victory Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-10",
+          "weekday": "Sunday",
+          "name": "Victory Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-11",
+          "weekday": "Monday",
+          "name": "Victory Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-12",
+          "weekday": "Friday",
+          "name": "Russia Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-13",
+          "weekday": "Saturday",
+          "name": "Russia Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-14",
+          "weekday": "Sunday",
+          "name": "Russia Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "RW": {
+      "name": "Rwanda",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid-al-Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-01",
+          "weekday": "Wednesday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-04",
+          "weekday": "Saturday",
+          "name": "Liberation Day(Kwibohora)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-06",
+          "weekday": "Monday",
+          "name": "Liberation Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "SD": {
+      "name": "Sudan",
+      "holidays": [
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Corban Bairam Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Corban Bairam / Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Corban Bairam Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Corban Bairam Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Corban Bairam Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Islamic New Year",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "SE": {
+      "name": "Sweden",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day(Första maj)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day(Kristi himmelsfärdsdag)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-23",
+          "weekday": "Saturday",
+          "name": "Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whit Sunday(Pingstdagen)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-06",
+          "weekday": "Saturday",
+          "name": "National Day(Nationaldagen)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-19",
+          "weekday": "Friday",
+          "name": "Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-20",
+          "weekday": "Saturday",
+          "name": "Midsummer's Day(Midsommardagen)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Hari Raya Haji(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Vesak Day(Buddha Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Buddha Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "SI": {
+      "name": "Slovenia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-02",
+          "weekday": "Saturday",
+          "name": "May Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-24",
+          "weekday": "Sunday",
+          "name": "Whitsunday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Day of Slovenian Sovereignty(National Day)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "SK": {
+      "name": "Slovakia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "May Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-08",
+          "weekday": "Friday",
+          "name": "Liberation of the Republic(might be canceled beginning in 2026)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-05",
+          "weekday": "Sunday",
+          "name": "Saints Cyril and Methodius' Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "SN": {
+      "name": "Senegal",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Tabaski(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-25",
+          "weekday": "Thursday",
+          "name": "Tamkharit(Ashura)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "SY": {
+      "name": "Syria",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Islamic New Year",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "TD": {
+      "name": "Chad",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Tabaski / Aid el Kabir(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "TG": {
+      "name": "Togo",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-14",
+          "weekday": "Thursday",
+          "name": "Ascension Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Whit Monday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Tabaski(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-21",
+          "weekday": "Sunday",
+          "name": "Martyrs' Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "National Labour Day(except Government)",
+          "reason": "banks private sector",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-04",
+          "weekday": "Monday",
+          "name": "Anniversary of the Coronation of King Maha Vajiralongkorn",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-11",
+          "weekday": "Monday",
+          "name": "Royal Ploughing Ceremony",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Visakha Bucha Day(Buddha Day)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Visakha Bucha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-03",
+          "weekday": "Wednesday",
+          "name": "H.M. Queen Suthida Bajrasudhabimalalakshana’s Birthday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-28",
+          "weekday": "Tuesday",
+          "name": "H.M. King Maha Vajiralongkorn Phra Vajiraklaochaoyuhua’s Birthday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-29",
+          "weekday": "Wednesday",
+          "name": "Asarnha Bucha Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-30",
+          "weekday": "Thursday",
+          "name": "Khao Phansa(Buddhist Lent begins)",
+          "reason": "government",
+          "type": "public"
+        }
+      ]
+    },
+    "TN": {
+      "name": "Tunisia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Aïd El Kebir / El-Idha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Aïd El Kebir / El-Idha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Aïd El Kebir / El-Idha Holiday",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Ras el am el Hejri / Hégire(Islamic New Year)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-25",
+          "weekday": "Saturday",
+          "name": "Republic Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "TW": {
+      "name": "Taiwan",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-02",
+          "weekday": "Saturday",
+          "name": "Labor Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-03",
+          "weekday": "Sunday",
+          "name": "Labor Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-19",
+          "weekday": "Friday",
+          "name": "Dragon Boat Festival",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-20",
+          "weekday": "Saturday",
+          "name": "Dragon Boat Festival Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-21",
+          "weekday": "Sunday",
+          "name": "Dragon Boat Festival Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "TZ": {
+      "name": "Tanzania",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "International Workers' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Iddi El Haji(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Islamic New Year(Zanzibar)",
+          "reason": "regional",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-01",
+          "weekday": "Wednesday",
+          "name": "Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-07",
+          "weekday": "Tuesday",
+          "name": "Maonyesho ya Saba Saba(Dar es Salaam Trade Fair)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "UA": {
+      "name": "Ukraine",
+      "holidays": [
+        {
+          "date": "2026-05-08",
+          "weekday": "Friday",
+          "name": "Day of Remembrance and Victory over Nazism(might be canceled due to martial law)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Orthodox Pentecost",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Orthodox Pentecost Monday(might be canceled due to martial law)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-28",
+          "weekday": "Sunday",
+          "name": "Constitution Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-29",
+          "weekday": "Monday",
+          "name": "Constitution Day Holiday(might be canceled due to martial law)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-15",
+          "weekday": "Wednesday",
+          "name": "Day of Ukrainian Statehood(might be canceled due to martial law)",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "UG": {
+      "name": "Uganda",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Idd-al-Adhuha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-03",
+          "weekday": "Wednesday",
+          "name": "Uganda Martyrs' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-09",
+          "weekday": "Tuesday",
+          "name": "National Heroes' Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "UY": {
+      "name": "Uruguay",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-18",
+          "weekday": "Monday",
+          "name": "Battle of Las Piedras Day",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-19",
+          "weekday": "Friday",
+          "name": "José Artigas Birthday / Día del Nunca Más",
+          "reason": "banks government",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-18",
+          "weekday": "Saturday",
+          "name": "Constitution Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "holidays": [
+        {
+          "date": "2026-05-09",
+          "weekday": "Saturday",
+          "name": "Day of Remembrance and Honors(Xotira va Qadirlash Kuni)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-11",
+          "weekday": "Monday",
+          "name": "Day of Remembrance and Honors Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Feast of Sacrifice(Qurbon Hayit / Iyd ul Adha)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Feast of Sacrifice Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Feast of Sacrifice Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "VE": {
+      "name": "Venezuela",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labor Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-18",
+          "weekday": "Monday",
+          "name": "Ascension Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-08",
+          "weekday": "Monday",
+          "name": "Corpus Christi Bank Holiday",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-24",
+          "weekday": "Wednesday",
+          "name": "Battle of Carabobo Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-29",
+          "weekday": "Monday",
+          "name": "Saints Peter and Paul's Day",
+          "reason": "banks",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-05",
+          "weekday": "Sunday",
+          "name": "Independence Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-24",
+          "weekday": "Friday",
+          "name": "Simón Bolívar's Birthday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "VN": {
+      "name": "Vietnam",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "International Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-02",
+          "weekday": "Saturday",
+          "name": "Liberation/Reunification Day Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-03",
+          "weekday": "Sunday",
+          "name": "Liberation/Reunification Day Holiday",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "YE": {
+      "name": "Yemen",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day(might move to Sat. May. 2)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-22",
+          "weekday": "Friday",
+          "name": "Unification Day(might move to Sat. May. 23)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-26",
+          "weekday": "Tuesday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-27",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha(Feast of Sacrifice)",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-28",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-29",
+          "weekday": "Friday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-30",
+          "weekday": "Saturday",
+          "name": "Eid al Adha Holiday",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-31",
+          "weekday": "Sunday",
+          "name": "Eid al Adha Holiday",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-01",
+          "weekday": "Monday",
+          "name": "Eid al Adha Holiday",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-02",
+          "weekday": "Tuesday",
+          "name": "Eid al Adha Holiday",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-03",
+          "weekday": "Wednesday",
+          "name": "Eid al Adha Holiday",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-04",
+          "weekday": "Thursday",
+          "name": "Eid al Adha Holiday",
+          "reason": "government",
+          "type": "public"
+        },
+        {
+          "date": "2026-06-16",
+          "weekday": "Tuesday",
+          "name": "Islamic New Year",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "ZM": {
+      "name": "Zambia",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Labour Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "African Freedom Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-06",
+          "weekday": "Monday",
+          "name": "Heroes' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-07-07",
+          "weekday": "Tuesday",
+          "name": "Unity Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    },
+    "ZW": {
+      "name": "Zimbabwe",
+      "holidays": [
+        {
+          "date": "2026-05-01",
+          "weekday": "Friday",
+          "name": "Workers' Day",
+          "reason": "",
+          "type": "public"
+        },
+        {
+          "date": "2026-05-25",
+          "weekday": "Monday",
+          "name": "Africa Day",
+          "reason": "",
+          "type": "public"
+        }
+      ]
+    }
+  }
+}
